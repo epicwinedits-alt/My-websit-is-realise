@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rahul it web</title>
+    <style>
+      body{background-color:lightblue;}
+      h1{color: black;
+      height:100px;
+      background-color:red;
+      text-align:center;
+      border: 2px solid black;
+      padding: 30px;
+      margin:25px;
+      border-radius:15px;}
+      div{width:260px;
+      height:160px;
+      background-color:green;
+      border-radius:20px;
+      border:3px solid black;
+      margin:20px;
+      padding:20px;}
+      p{color:black;
+      font-size:22px;}
+      button{}
+    </style>
+   </head>
+   <body>
+     <h1>W.E.L.C.O.M.E MY COMPANY</h1>
+     <h1>RAHUL IT WEB COMPANY</h1>
+     <div>
+       <h2>W..E..L..C..O..M..E</h2>
+       <h2>my first web</h2>
+       <h2>coming soon</h2>
+     </div>
+     <h2>my website is </h2>
+     <ol type="A">
+       <li>web</li>
+       <li>app</li>
+       <li>coding</li>
+     </ol>
+     <h2>web is coding</h2>
+     <ul>
+       <li>html</li>
+       <li>css</li>
+       <li>python</li>
+     </ul>
+     <table border="2"align="center"color="red"width="300"height="180">
+       <tr bgcolor="green">
+         <th>name</th>
+         <th>code</th>
+       </tr>
+       <tr bgcolor="brown">
+         <th>rahul web company</th>
+         <th>html,css,python</th>
+       </tr>
+     </table>
+     <p>rahul it form</p>
+     <form>
+       <fieldset>
+         <legend>RAHUL IT FORM RAGISTRATION</legend>
+         name:
+         <input type ="name"name="name"placeholder="enter your name">
+         <hr><hr>
+         aadhar no:
+         <input type="number"name="number"placeholder="enter your aadhar no.">
+         <hr><hr>
+         father name:
+         <input type="name"name="name"placeholder="enter father name">
+         <hr><hr>
+         mother name:
+         <input type="name"name="name"placeholder="enter mother name">
+         <hr><hr>
+         age:
+         <input type="number"name="number"placeholder="enter age">
+         <hr><hr>
+         mob:
+         <input type="number"name="number"placeholder="enter mobile number">
+         <hr><hr>
+         address:<textarea></textarea>
+         <hr><hr>
+         email:
+         <input type="email"name="email"placeholder="enter @email">
+         <hr><hr>
+         password:
+         <input type="password"name="password"placeholder="enter your password">
+         <hr><hr>
+         date:
+         <input type="date"name="date">
+         <hr><hr>
+         month:
+         <input type="month"name="month">
+         <hr><hr>
+         time:
+         <input type="time"name="time">
+         <hr><hr>
+         datetime:
+         <input type="datetime-local"name="datetime-local">
+         <hr><hr>
+         week:
+         <input type="week"name="week">
+         <hr><hr>
+         image:
+         <input type="file"name="image">
+         <hr><hr>
+         country:
+         <select>
+           <option>select a country</option>
+           <option>india</option>
+           <option>america</option>
+           <option>netherland</option>
+           <option>china</option>
+           <option>russia</option>
+           <option>new zealand</option>
+           <option>england</option>
+           <option>zimbawbe</option>
+           <option>shrilanka</option>
+           <option>kazaksthan</option>
+           <option>dubai</option>
+      
+           <option>other</option>
+         </select>
+         <hr><hr>
+         hobby:
+         <input type="checkbox"value="a"/>app
+         <input type="checkbox"value="w"/>web
+         <input type="checkbox"value="f"/>file
+         <input type="checkbox"value="o"/>other
+         <hr><hr>
+         gender:
+         <input type="radio"value="m"name="gender"/>male
+         <input type="radio"value="f"name="gender"/>female
+         <input type="radio"value="o"name="gender"/>other
+         <hr><hr>
+         range:
+         <input type="range"name="range">
+         <hr><hr>
+         <input type="submit"name="submit"/>
+         <input type="reset"name="reset"/>
+       </fieldset>
+     </form>
+   </body>
+   </html>
